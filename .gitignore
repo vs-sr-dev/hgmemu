@@ -1,0 +1,13 @@
+roms/
+roms_src/
+bios/
+*.zip
+*.7z
+*.bin
+*.u1
+build*/
+dist/
+screenshots/
+*.ini
+refs/
+__pycache__/
