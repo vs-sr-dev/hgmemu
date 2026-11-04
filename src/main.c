@@ -566,7 +566,7 @@ static void controller_added(int device)
 		if ((s_pad[p] = SDL_GameControllerOpen(device)))
 		{
 			s_kbd = 0;
-			toast("player %d: %s - keyboard: player %d", p + 1, SDL_GameControllerName(s_pad[p]), kbd_player() + 1);
+			toast("controller: %s", SDL_GameControllerName(s_pad[p]));
 		}
 		return;
 	}
@@ -580,7 +580,7 @@ static void controller_removed(SDL_JoystickID id)
 			SDL_GameControllerClose(s_pad[p]);
 			s_pad[p] = NULL;
 			s_kbd = 0;
-			toast("player %d: controller disconnected - keyboard: player %d", p + 1, kbd_player() + 1);
+			toast("controller disconnected");
 		}
 }
 
