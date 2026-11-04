@@ -62,13 +62,17 @@ Port A, all inputs (MA = FFh), active low:
 
 | Bit | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
 |-|-|-|-|-|-|-|-|-|
-| | START | SELECT | B? | A? | LEFT | RIGHT | UP | DOWN |
+| | START | SELECT | A | B | UP | DOWN | LEFT | RIGHT |
 
-Bits 0-3: Tennis moves its player with them within bounds that settle the axes: the
-coordinate driven by bits 1/0 is held to 03h-1Ah or 22h-35h, one half of a vertical court.
-Bit 7 starts Tennis and Bubble Boy from their title screens; bit 6 toggles the sound in
-Tennis (it flips port C bit 4 between TO and plain output). Bits 4 and 5 are the two action
-buttons (Kung Fu dispatches on them next to left/right), but which one is A is not settled.
+Settled by playing Kung Fu, whose instructions screen says what each control does (up
+jumps, down kneels, A kicks, B punches). The code agrees: Tennis moves its player with
+bits 3/2 on one coordinate and 1/0 on the other, the latter held to 03h-1Ah or 22h-35h,
+one half of a court seen side on. Bit 7 starts Tennis and Bubble Boy from their title
+screens; bit 6 toggles the sound in Tennis (it flips port C bit 4 between TO and plain
+output).
+
+A first guess read Tennis's court as vertical and swapped the axes: the bounds alone say
+which coordinate stays in one half, not which way the court lies.
 
 ## Sound
 

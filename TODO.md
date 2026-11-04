@@ -14,7 +14,7 @@
 
 ## Next
 
-- Settle which of port A bits 4 and 5 is A and which is B (play Kung Fu: A kicks, B punches)
+- Check the controls in a few more games (settled in Kung Fu)
 - Play every game through and note anything odd
 - LCD response: the real screen is slow; blend frames (an option) if games flicker
 - The screen's look: dot gaps, colours from photos of a real unit

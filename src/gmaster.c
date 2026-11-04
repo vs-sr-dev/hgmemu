@@ -72,9 +72,9 @@ static void bus_write(void *ctx, uint16_t a, uint8_t v)
 		sed_write(&s_lcd[1], a & 1, v);
 }
 
-/* the buttons on port A from bit 0 (0 = pressed). Tennis moves its player with bits 0-3
- * inside bounds that only fit one way (y kept in one half of the court) */
-static const int s_pa_bit[8] = { PAD_DOWN, PAD_UP, PAD_RIGHT, PAD_LEFT, PAD_A, PAD_B, PAD_SELECT, PAD_START };
+/* the buttons on port A from bit 0 (0 = pressed), as played in Kung Fu: up jumps, down
+ * kneels, A kicks and B punches as its instructions screen says */
+static const int s_pa_bit[8] = { PAD_RIGHT, PAD_LEFT, PAD_DOWN, PAD_UP, PAD_B, PAD_A, PAD_SELECT, PAD_START };
 
 static uint8_t port_in(void *ctx, int port)
 {
@@ -197,10 +197,15 @@ static int gm_audio_take(int16_t *out, int max)
 	return n;
 }
 
+/* one player: whatever the frontend gives either pad (the keyboard goes to the second one
+ * when a controller is plugged in) */
+static uint32_t s_pads[2];
+
 static void gm_set_pad(int pad, uint32_t buttons)
 {
-	if (pad == 0)
-		s_pad = buttons;
+	if (pad == 0 || pad == 1)
+		s_pads[pad] = buttons;
+	s_pad = s_pads[0] | s_pads[1];
 }
 
 void gm_trace(FILE *f) { s_trace = f; }
