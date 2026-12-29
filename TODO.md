@@ -21,7 +21,7 @@
 - The rest of the BIOS's CALT routines (92h-BAh)
 - Pause/resume of the sound with the window (no clicks)
 - Tests: the instruction examples from chapter 14 of the 87AD manual as a self-check
-- Release: Windows zip with SDL2.dll, Linux build
+- Release: Linux build (the Windows zip is there)
 
 ## Not emulated (no game uses them)
 

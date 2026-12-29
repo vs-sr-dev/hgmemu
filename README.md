@@ -18,7 +18,8 @@ the first game you open asks for it once.
 
 ## Use
 
-Start `hgmemu.exe`. Drop a cartridge image on the window, or click to look for one
+On Windows, get the zip from the [releases](https://github.com/vs-sr-dev/hgmemu/releases/latest)
+and unpack it anywhere; elsewhere, [build it](#build). Start `hgmemu.exe`. Drop a cartridge image on the window, or click to look for one
 (Ctrl+O does the same at any time). A plain `.bin` or a `.zip` with the game in it are both
 fine, No-Intro and MAME sets as they come.
 
