@@ -7,8 +7,8 @@ a one-voice beeper and 18 cartridges. Open it, drop a cartridge on the window, p
 Written from scratch from the chips' data sheets and the console's own code; how the
 machine works, as far as we know it, is in [docs/hardware.md](docs/hardware.md).
 
-Status: all 18 known cartridges start and play, with sound. Work in progress: see
-[TODO.md](TODO.md).
+Status: all 18 known cartridges start and play, with sound (each one tried again in
+December 2026). None has been played through to its end yet: see [TODO.md](TODO.md).
 
 hgmemu does not come with any game or BIOS: bring your own dumps.
 
@@ -34,7 +34,8 @@ From a terminal: `hgmemu game.zip`. `hgmemu --help` lists the options.
 | START | Enter | Start |
 | SELECT | Right Shift, Backspace | Back / Select |
 
-SELECT turns the sound on and off in most games.
+SELECT turns the sound on and off in most games. *Hyper Space* starts silent: press it
+once the game has begun.
 
 ### Keys
 
